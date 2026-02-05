@@ -1,0 +1,22 @@
+interface Payment {
+    void pay();
+}
+
+class GooglePay implements Payment {
+    public void pay() {
+        System.out.println("Payment via GooglePay");
+    }
+}
+
+class PhonePe implements Payment {
+    public void pay() {
+        System.out.println("Payment via PhonePe");
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Payment p = new GooglePay();
+        p.pay();
+    }
+}
